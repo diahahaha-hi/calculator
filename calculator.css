@@ -1,0 +1,47 @@
+ .contaniner{
+	margin:50px;
+	padding:10px;
+	width: 284px;
+	border-radius:8px;
+	background-color: #5e5c5e;
+}
+
+#merkCalculator {
+	font-weight:bold;
+	text-align:center;
+	color:#f5dfed;
+	font-family:Verdana;
+}
+
+.display {
+	background-color: #f5dfed;
+	padding: 15px;
+	width: 250px;
+	text-align: right;
+	font-size: 20px;
+	font-family:courier;
+	border-radius:10px;
+}
+
+#output{
+	width: 250px;
+}
+
+button {
+	padding: 10px;
+	width: 67px;
+	height: 45px;
+	margin-top: 10px;
+	background-color: #f5dfed;
+	color: #5e5c5e;
+	font-size: 20px;
+}
+
+button:hover {
+cursor: pointer;
+	background-color:#f5dfed  ;
+}
+
+	button:active {
+	background-color: #f5dfed;
+}
